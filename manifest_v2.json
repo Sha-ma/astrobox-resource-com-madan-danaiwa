@@ -3,7 +3,7 @@
     "id": "com.madan.danaiwa",
     "restype": "quick_app",
     "name": "合成大奶娃",
-    "description": "合成神的奶娃 享神的人生",
+    "description": "是一款以合成大西瓜为主要逻辑的合成类游戏。从小奶蛋到神奶蛙 ，每个贴图都很有趣味。配合上特殊的物理模拟方式，QQ 弹弹，让人很难停下来。",
     "preview": [
       "media/screenshot-1-play.png",
       "media/screenshot-2-angel.png",
@@ -37,7 +37,5 @@
       "versionCode": 4
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
