@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "com.madan.danaiwa",
+    "restype": "quick_app",
+    "name": "合成大奶娃",
+    "description": "合成神的奶娃 享神的人生",
+    "preview": [
+      "media/screenshot-1-play.png",
+      "media/screenshot-2-angel.png",
+      "media/screenshot-3-over.png"
+    ],
+    "icon": "media/icon-512.webp",
+    "cover": "media/cover-1200x800.png",
+    "author": [
+      {
+        "name": "bandbbs_230727",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ反馈/交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=Oemk20wGjXDazczidUVXUg8XOMHAfjNx49zI96aNpcwKZvGsxGtyvMFQbOfp3BGW&busi_data=eyJncm91cENvZGUiOiIxMTA1ODYwMjE4IiwidG9rZW4iOiJ0cWpVMDhsRlBXNTFXeHlPOXRucW52NWZteVFjZlAyTUVSa0cvbGxYSWFFa3A5MzBSVWxmbmpXakljNkFTMGEwIiwidWluIjoiMjE0MzYxNjI0In0%3D&data=PAjSAQEStTEqJ6xYXNU1U8H7RTwsJlRKo85yOpMWSiYpusswKS21LhNVgrLdrlvn3T1l-42LBiNkAHaK4AQ32A&svctype=4&tempid=h5_group_info",
+      "icon": "chat-centered"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.3",
+      "file_name": "downloads/com.madan.danaiwa.1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "1.0.3",
+      "file_name": "downloads/com.madan.danaiwa.1.0.3.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
