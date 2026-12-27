@@ -6,6 +6,7 @@
     "description": "是一款以合成大西瓜为主要逻辑的合成类游戏。从小奶蛋到神奶蛙 ，每个贴图都很有趣味。配合上特殊的物理模拟方式，QQ 弹弹，让人很难停下来。",
     "preview": [
       "media/screenshot-1-play.png",
+      "media/download.png",
       "media/screenshot-2-angel.png",
       "media/screenshot-3-over.png"
     ],
@@ -35,6 +36,11 @@
       "version": "1.0.3",
       "file_name": "downloads/com.madan.danaiwa.1.0.3.rpk",
       "versionCode": 4
+    },
+    "xmb11": {
+      "version": "1.1.2",
+      "file_name": "downloads/环11-合成大奶娃-v1.1.2.rpk",
+      "versionCode": 7
     }
   },
   "ext": {
