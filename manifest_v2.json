@@ -37,5 +37,9 @@
       "versionCode": 4
     }
   },
-  "ext": {}
+  "ext": {
+    "nsfw": {
+      "reason": "内含奶蛙请绷住"
+    }
+  }
 }
