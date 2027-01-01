@@ -3,12 +3,14 @@
     "id": "com.madan.danaiwa",
     "restype": "quick_app",
     "name": "合成大奶娃",
-    "description": "是一款以合成大西瓜为主要逻辑的合成类游戏。从小奶蛋到神奶蛙 ，每个贴图都很有趣味。配合上特殊的物理模拟方式，QQ 弹弹，让人很难停下来。",
+    "description": "合成大奶娃 此应用为Kern版本 可选择性下载kern （无kern也可使用）\n\n合成大奶娃 在原《合成大奶娃》的基础上\n1. 新增存档功能\n2. 新增更多玩法\n3. 新增倾斜晃动棋盘功能\n4. 去掉棋子空白部分\n5.合成大奶蛙（原合成大奶娃），是一款已合成大西瓜为原型的抽象玩梗游戏，在原有基础上增加弹性使其QQ弹弹变化莫测 （曾有网友说在班里传着玩了五天）\n\n在此感谢大家对作者游戏的赞同与认可 也是你们在发现问题时及时的反馈 才有今天这么多的下载量\n声明：原型来源于网页端 本人仅为移植",
     "preview": [
-      "media/screenshot-1-play.png",
-      "media/download.png",
-      "media/screenshot-2-angel.png",
-      "media/screenshot-3-over.png"
+      "media/336x480-03-play.png",
+      "media/212x520-03-play.png",
+      "media/336x480-04-menu.png",
+      "media/212x520-04-menu.png",
+      "media/336x480-07-restored.png",
+      "media/212x520-06-exit-tip.png"
     ],
     "icon": "media/icon-512.webp",
     "cover": "media/cover-1200x800.png",
@@ -28,29 +30,46 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.madan.danaiwa.1.0.3.rpk",
-      "versionCode": 4
+      "version": "2.2.0",
+      "file_name": "downloads/环9Pro-合成大奶娃-v2.2.0.rpk",
+      "versionCode": 22
     },
     "xmb10p": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.madan.danaiwa.1.0.3.rpk",
-      "versionCode": 4
+      "version": "2.2.0",
+      "file_name": "downloads/环10Pro-合成大奶娃-v2.2.0.rpk",
+      "versionCode": 22
     },
     "xmb11": {
-      "version": "1.1.4",
-      "file_name": "downloads/环11-合成大奶娃-v1.1.4.rpk",
-      "versionCode": 9
+      "version": "2.2.0",
+      "file_name": "downloads/环11-合成大奶娃-v2.2.0.rpk",
+      "versionCode": 22
     },
     "xmb9": {
-      "version": "1.0.2",
-      "file_name": "downloads/环9-合成大奶娃-v1.0.2.rpk",
-      "versionCode": 3
+      "version": "2.2.0",
+      "file_name": "downloads/环9-合成大奶娃-v2.2.0.rpk",
+      "versionCode": 22
+    },
+    "xmb10": {
+      "version": "2.2.0",
+      "file_name": "downloads/环10-合成大奶娃-v2.2.0.rpk",
+      "versionCode": 22
     }
   },
   "ext": {
     "nsfw": {
-      "reason": "内含奶蛙请绷住"
+      "reason": "内含奶蛙请绷住 推荐搭配Kern使用 性能更强"
+    },
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "kern"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
     }
   }
 }
